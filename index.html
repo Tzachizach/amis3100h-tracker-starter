@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comment Letter Tracker</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow" id="team"></p>
+    <h1 id="title">Comment Letter Tracker</h1>
+    <nav><a href="index.html" aria-current="page">Results</a><a href="doc.html?f=methods.md">Methods</a><a href="doc.html?f=codebook/codebook_v2.md">Codebook</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section aria-labelledby="h-head">
+    <h2 id="h-head">Headline numbers</h2>
+    <p class="note" id="basis"></p>
+    <div class="kpis" id="kpis"></div>
+    <div class="charts" id="charts"></div>
+  </section>
+  <section aria-labelledby="h-table">
+    <h2 id="h-table">Every letter</h2>
+    <div class="filters">
+      <label>Search <input id="q" type="search" placeholder="Name, quote, code…"></label>
+      <label id="filterwrap">Stance <select id="f"><option value="">All</option></select></label>
+      <span class="note" id="shown"></span>
+    </div>
+    <div class="tablewrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+  </section>
+</main>
+<footer class="wrap note" id="foot"></footer>
+<script src="assets/site.js"></script>
+<script>Tracker.results()</script>
+</body>
+</html>

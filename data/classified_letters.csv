@@ -1,0 +1,6 @@
+letter_id,commenter,date,words,stance,commenter_type,arguments,key_quote,coded_by,sec_url,weight
+EX01,Example Writer A,2026-06-01,45,Oppose,Individual,IP; IA,Example quote: small investors need quarterly numbers.,example,https://www.sec.gov/comments/s7-2026-15/s7202615.htm,
+EX02,Example Writer B,2026-06-02,120,Oppose,Accountant (CPA),AU; MF,Example quote: reviews every quarter catch errors early.,example,https://www.sec.gov/comments/s7-2026-15/s7202615.htm,
+EX03,Example Writer C,2026-06-03,300,Support,Issuer / Corporate — current,CB; ST,Example quote: the cost of three 10-Qs is hard to justify.,example,https://www.sec.gov/comments/s7-2026-15/s7202615.htm,
+EX04,Example Writer D,2026-06-04,15,Oppose,Individual,NR,Example quote: keep it quarterly.,example,https://www.sec.gov/comments/s7-2026-15/s7202615.htm,
+EX05,Example Writer E,2026-06-05,200,Conditional,Trade association / advocacy organization,AL; CB,Example quote: allow semiannual reporting for small companies only.,example,https://www.sec.gov/comments/s7-2026-15/s7202615.htm,

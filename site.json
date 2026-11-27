@@ -1,0 +1,9 @@
+{
+  "title": "Comment Letter Tracker: Semiannual Reporting (S7-2026-15)",
+  "team": "Team 00",
+  "members": ["Partner One", "Partner Two"],
+  "data": "data/classified_letters.csv",
+  "summary_fields": ["stance", "commenter_type"],
+  "multi_fields": ["arguments"],
+  "weight_field": "weight"
+}
