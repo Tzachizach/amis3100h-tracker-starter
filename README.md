@@ -2,6 +2,8 @@
 
 AMIS 3100H, Spring 2027. Your team uses this repo from Milestone 3 to the end of the project. It holds your codebook, your prompts, your classified letters, and a website that shows your results.
 
+**Stuck?** Ask the [Tracker Helper](https://notebook.google.com/notebook/79ac04af-4953-4658-aef8-8f7b3b68c5f5), a chat that answers questions about this repo, GitHub and the milestone sheets. It helps with the mechanics, not the graded work.
+
 ## Set it up (once per team, about 10 minutes)
 
 1. **Make your team's copy.** At the top of this page, click **Use this template**, then **Create a new repository**. Name it `tracker-team-XX` (your team number), make it **Public**, and click **Create repository**. One partner does this.
