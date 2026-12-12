@@ -47,7 +47,7 @@ When an assignment is done, mark it with a release, so we can see exactly what y
 1. On your repo's main page, click **Releases → Create a new release**.
 2. Under *Choose a tag*, type `a3` (or `a4`, `a5`, `a6`) and click **Create new tag**.
 3. Give the release a title, such as "Assignment 3: codebook v2", and click **Publish release**.
-4. Submit the link to your repo on Carmen.
+4. You land on the release's own page. Copy its address from the browser (it ends in `/releases/tag/a3`) and submit that link on Carmen.
 
 You can keep working after a release. Later changes don't affect the tagged version.
 
