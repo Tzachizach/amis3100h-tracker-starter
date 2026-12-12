@@ -8,7 +8,7 @@ AMIS 3100H, Spring 2027. Your team uses this repo from Assignment 3 to the end o
 
 1. **Make your team's copy.** At the top of this page, click **Use this template**, then **Create a new repository**. Name it `tracker-team-XX` (your team number), make it **Public**, and click **Create repository**. One partner does this.
 2. **Add your partner.** In your new repo, go to **Settings → Collaborators → Add people** and add your partner's GitHub username.
-3. **Turn on the website.** Go to **Settings → Pages**. Under *Build and deployment*, set *Source* to **Deploy from a branch**, choose the **main** branch and the **/ (root)** folder, and click **Save**. After a minute or two, the page shows your site's address, something like `https://yourname.github.io/tracker-team-XX/`.
+3. **Turn on the website.** Go to **Settings → Pages**. Under *Build and deployment*, set *Source* to **Deploy from a branch**, choose the **main** branch and the **/ (root)** folder, and click **Save**. The first time can take up to 10 minutes; the **Actions** tab shows a yellow dot while it builds and a green check when it's done. Then the page shows your site's address, something like `https://yourname.github.io/tracker-team-XX/`.
 4. **Put your names on it.** Open `site.json`, click the pencil icon, and change `team` and `members`. Click **Commit changes**. Reload your site to see them.
 
 You can do everything in the browser on github.com. You don't need to install anything.
@@ -48,6 +48,8 @@ When an assignment is done, mark it with a release, so we can see exactly what y
 2. Under *Choose a tag*, type `a3` (or `a4`, `a5`, `a6`) and click **Create new tag**.
 3. Give the release a title, such as "Assignment 3: codebook v2", and click **Publish release**.
 4. You land on the release's own page. Copy its address from the browser (it ends in `/releases/tag/a3`) and submit that link on Carmen.
+
+We grade your work from the release, not from the latest version of the repo. To see exactly what we will see, open any file at the release: put `blob/a3/` in front of its path, for example `https://github.com/<your-username>/<your-repo>/blob/a3/codebook/codebook_v2.md`. Check it before the deadline.
 
 You can keep working after a release. Later changes don't affect the tagged version.
 
