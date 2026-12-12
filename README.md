@@ -1,8 +1,8 @@
 # Comment Letter Tracker: starter repo
 
-AMIS 3100H, Spring 2027. Your team uses this repo from Milestone 3 to the end of the project. It holds your codebook, your prompts, your classified letters, and a website that shows your results.
+AMIS 3100H, Spring 2027. Your team uses this repo from Assignment 3 to the end of the project. It holds your codebook, your prompts, your classified letters, and a website that shows your results.
 
-**Stuck?** Ask the [Tracker Helper](https://notebook.google.com/notebook/79ac04af-4953-4658-aef8-8f7b3b68c5f5), a chat that answers questions about this repo, GitHub and the milestone sheets. It helps with the mechanics, not the graded work.
+**Stuck?** Ask the [Tracker Helper](https://notebook.google.com/notebook/79ac04af-4953-4658-aef8-8f7b3b68c5f5), a chat that answers questions about this repo, GitHub and the assignment sheets. It helps with the mechanics, not the graded work.
 
 ## Set it up (once per team, about 10 minutes)
 
@@ -17,12 +17,12 @@ You can do everything in the browser on github.com. You don't need to install an
 
 | File or folder | What it is | When you fill it in |
 |---|---|---|
-| `codebook/codebook_v2.md` | Your codebook: categories, definitions, rules, examples | Milestone 3 |
-| `prompts/classify_prompt.md` | The exact prompt you give the AI model | Milestone 4 |
-| `prompts/prompt_log.md` | A log of every AI use | Every milestone |
-| `data/classified_letters.csv` | One row per letter with your labels | Milestones 4 and 5 |
-| `methods.md` | The Methods page of your site | Milestone 6 |
-| `site.json` | Your team name, and which columns the site summarizes | Setup, and Milestone 6 |
+| `codebook/codebook_v2.md` | Your codebook: categories, definitions, rules, examples | Assignment 3 |
+| `prompts/classify_prompt.md` | The exact prompt you give the AI model | Assignment 4 |
+| `prompts/prompt_log.md` | A log of every AI use | Every assignment |
+| `data/classified_letters.csv` | One row per letter with your labels | Assignments 4 and 5 |
+| `methods.md` | The Methods page of your site | Assignment 6 |
+| `site.json` | Your team name, and which columns the site summarizes | Setup, and Assignment 6 |
 | `letters/` | The letter files from Carmen (optional) | Whenever you like |
 | `index.html`, `doc.html`, `assets/` | The website itself | Leave these alone |
 
@@ -34,19 +34,19 @@ You can do everything in the browser on github.com. You don't need to install an
 - Your label columns, named after your codebook's categories, such as `stance`, `commenter_type` and `arguments`. You can add, rename or remove label columns.
 - For a column that can hold several labels, such as `arguments`, separate them with semicolons: `IA; FR`.
 - `coded_by`: `human`, `AI`, or `both`.
-- `weight`: leave it blank until Milestone 5, when you get each letter's weight. When every row has a weight, the site reports weighted shares for the whole docket.
+- `weight`: leave it blank until Assignment 5, when you get each letter's weight. When every row has a weight, the site reports weighted shares for the whole docket.
 
 The easiest way to edit it is in Excel or Google Sheets. Save as **CSV UTF-8**, then upload it to the `data` folder on GitHub (**Add file → Upload files**), replacing the old one.
 
 Then tell the site which columns to chart. In `site.json`, `summary_fields` lists the single-label columns (one chart each), and `multi_fields` lists the several-label columns. The names must match your CSV headers exactly.
 
-## Submitting a milestone
+## Submitting an assignment
 
-When a milestone is done, mark it with a release, so we can see exactly what you handed in:
+When an assignment is done, mark it with a release, so we can see exactly what you handed in:
 
 1. On your repo's main page, click **Releases → Create a new release**.
-2. Under *Choose a tag*, type `m3` (or `m4`, `m5`, `m6`) and click **Create new tag**.
-3. Give the release a title, such as "Milestone 3: codebook v2", and click **Publish release**.
+2. Under *Choose a tag*, type `a3` (or `a4`, `a5`, `a6`) and click **Create new tag**.
+3. Give the release a title, such as "Assignment 3: codebook v2", and click **Publish release**.
 4. Submit the link to your repo on Carmen.
 
 You can keep working after a release. Later changes don't affect the tagged version.

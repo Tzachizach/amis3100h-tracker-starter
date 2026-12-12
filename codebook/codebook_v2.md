@@ -2,7 +2,7 @@
 
 Team: *your team number* · Version: *date*
 
-*This is your Milestone 3 deliverable. For every category, give each label a definition, a decision rule, one clear example and one hard case. A person who has never seen your work should be able to code a letter the same way you would.*
+*This is your Assignment 3 deliverable. For every category, give each label a definition, a decision rule, one clear example and one hard case. A person who has never seen your work should be able to code a letter the same way you would.*
 
 ## Category 1: *name (for example, Stance)*
 
@@ -26,4 +26,4 @@ Team: *your team number* · Version: *date*
 
 ## Test results
 
-*Milestone 3 test: the 10 letters both partners coded with this codebook. Report how many you agreed on for each category, and which rule you changed because of a disagreement.*
+*Assignment 3 test: the 10 letters both partners coded with this codebook. Report how many you agreed on for each category, and which rule you changed because of a disagreement.*
